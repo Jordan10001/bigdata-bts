@@ -1,0 +1,7 @@
+# Ignore folders
+data/
+dataset/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
